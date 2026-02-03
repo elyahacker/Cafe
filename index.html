@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Elya's Coffee Shop</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+  <style>
+    body,
+    html {
+      height: 100%;
+      font-family: "Inconsolata", sans-serif;
+    }
+
+    .bgimg {
+      background-position: center;
+      background-size: cover;
+      background-image: url(sekillll1.png);
+      min-height: 75%;
+    }
+
+    .menu {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top">
+    <div class="row padding black">
+      <div class="col s3">
+        <a href="#" class="button block black">Ana Səhifə</a>
+      </div>
+      <div class="col s3">
+        <a href="#about" class="button block black">Haqqımızda</a>
+      </div>
+      <div class="col s3">
+        <a href="#menu" class="button block black">Menyu</a>
+      </div>
+      <div class="col s3">
+        <a href="#where" class="button block black">Ünvan</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="bgimg display-container grayscale-min" id="home">
+    <div class="display-bottomleft center padding-large hide-small">
+      <span class="tag">Səhər 09:00-dan axşam 22:00-a qədər xidmətinizdəyik!</span>
+    </div>
+    <div class="display-middle center">
+      <span class="text-white" style="font-size:90px">Elya's Coffee Shop<br></span>
+    </div>
+    <div class="display-bottomright center padding-large">
+      <span class="text-white"> Xudu Memmedov küçəsi, 29 44 4a</span>
+    </div>
+  </header>
+
+  <div class="sand grayscale large">
+
+    <div class="container" id="about">
+      <div class="content" style="max-width:700px">
+        <h5 class="center padding-64"><span class="tag wide">HAQQIMIZDA</span></h5>
+        <p>Elya's Coffee, sadəcə bir qəhvə içmək məkanı deyil; bura dadın, estetikayla və səmimiyyətlə qovuşduğu bir sığınacaqdır. Bizim yolçuluğumuz illər öncə, bir fincan qəhvənin insan ruhuna toxuna biləcəyinə olan inamımızla başladı. Hər bir qonağımıza təqdim etdiyimiz təamın arxasında böyük bir zəhmət, seçicilik və kulinariya sevgisi dayanır. Biz inanırıq ki, yaxşı bir gün, yaxşı bir qəhvə ilə başlayır. Buna görə də, qəhvə dənələrimizi dünyanın ən nüfuzlu plantasiyalarından, etik ticarət prinsiplərinə sadiq qalaraq seçirik. Hər bir dənə xüsusi dərəcədə qovrulur və peşəkar baristalarımızın əllərində sənət əsərinə çevrilir. Lakin bizim keyfiyyət standartımız yalnız qəhvə ilə bitmir. Mətbəximizdə istifadə olunan hər bir məhsul — səhər yeməyi üçün seçilən kərə yağından tutmuş, pankeyklərimizi bəzəyən ən təzə giləmeyvələrə qədər — gündəlik olaraq yoxlanılır. </p>
+        <p>Biz "dondurulmuş məhsul" anlayışını qəbul etmirik; menyumuzdakı hər bir sendviç və hər bir şirniyyat siz sifariş verdiyiniz an, sizin üçün xüsusi olaraq hazırlanır. Çünki biz bilirik ki, əsl ləzzət təzəlikdə gizlidir. Elya's Coffee-yə addım atdığınız breastfeeding andan etibarən sizi yalnız qəhvə qoxusu deyil, həm də ruhunuzu dincəldən bir atmosfer qarşılayır. Biz hər bir detalı — işıqlandırmadan tutmuş musiqi seçiminə qədər — sizin rahatlığınız üçün dizayn etdik. Bura həm yaradıcı işləriniz üçün ilham mənbəyi, həm də sevdiklərinizlə bölüşəcəyiniz ən səmimi söhbətlərin ünvanıdır. Bizim üçün hər bir müştəri bir qonaq, hər bir fincan isə yeni bir dostluğun başlanğıcıdır. Sizi bu ləzzət dolu dünyada görməkdən və hekayəmizin bir parçası etməkdən qürur duyuruq. </p>
+        <p>Unutmayın, dünya bir fincan qəhvə ətrafında bir az daha yavaş və çox daha gözəl dönür.</p>
+        <div class="panel leftbar light-grey">
+          <p><i>""Təbiətin bizə bəxş etdiyi nemətlərdən layiqincə yararlanın — nə çox tez, nə də çox gec. Təzəlik, ən böyük ləzzətdir." </i></p>
+          <p>Şef, Qəhvə mütəxəssisi və Təsisçi: Toma Sirin</p>
+        </div>
+        <img src="coffeeshop.jpg" style="width:100%;max-width:1000px" class="margin-top">
+        <p><strong>İş saatlarımız:</strong> Səhər 09:00-dan axşam 22:00-a qədər xidmətinizdəyik!</p>
+        <p><strong>Ünvanımız:</strong> Xudu Memmedov küçəsi, 29 44 4a</p>
+      </div>
+    </div>
+
+    <div class="container" id="menu">
+      <div class="content" style="max-width:700px">
+
+        <h5 class="center padding-48"><span class="tag wide">MENYULARIMIZ</span></h5>
+
+        <div class="row center card padding">
+          <a href="javascript:void(0)" onclick="openMenu(event, 'Eat');" id="myLink">
+            <div class="col s6 tablink">Yeməklər</div>
+          </a>
+          <a href="javascript:void(0)" onclick="openMenu(event, 'Drinks');">
+            <div class="col s6 tablink">İçkilər</div>
+          </a>
+        </div>
+
+        <div id="Eat" class="container menu padding-48 card">
+          <h5>Çörək Səbəti</h5>
+          <p class="text-grey">Yeni bişmiş, meyvəli çörəklər və keks (maffin) çeşidləri-7.00 AZN</p><br>
+
+          <h5>Ballı-Badamlı Qranola</h5>
+          <p class="text-grey">Ballı qovrulmuş yulaf, kişmiş, badam və xurma ilə hazırlanmış təbii səhər yeməyi
+            (meyvələr ilə servis olunur)-7.00 AZN</p><br>
+
+          <h5>Belçika Vaflisi</h5>
+          <p class="text-grey">Vanimli xəmir və arpa unu (malted flour) ilə hazırlanmış xüsusi ləzzət-7.50 AZN</p>
+          <br>
+
+          <h5>Qayğanaq (Xüsusi üsulla)</h5>
+          <p class="text-grey">Qovrulmuş qırmızı bibər, sarımsaq və təzə göy soğan ilə hazırlanmış qayğanaq-7.50 AZN
+          </p><br>
+
+          <h5>Qarağat Pankeyklər</h5>
+          <p class="text-grey">Bol qarağat giləmeyvəsi, sirop və kərə yağı ilə-8.50 AZN</p>
+        </div>
+
+        <div id="Drinks" class="container menu padding-48 card">
+          <h5>Coffee</h5>
+          <p class="text-grey">Klassik Qəhvə - 2.50 AZN</p><br>
+
+          <h5>Chocolato</h5>
+          <p class="text-grey">Şokolato (Chocolato) - 4.50AZN</p><br>
+
+          <h5>Corretto</h5>
+          <p class="text-grey">Korretto (Corretto) - 5.00 AZN</p><br>
+
+          <h5>Iced tea</h5>
+          <p class="text-grey">Soyuq Çay (Iced Tea)- 3.00 AZN</p><br>
+
+          <h5>Soda</h5>
+          <p class="text-grey">Sərinləşdirici İçkilər - 2.50 AZN</p>
+        </div>
+        <img src="coffeehouse2.jpg" style="width:100%;max-width:1000px;margin-top:32px;">
+      </div>
+    </div>
+
+    <div class="container" id="where" style="padding-bottom:32px;">
+      <div class="content" style="max-width:700px">
+        <h5 class="center padding-48"><span class="tag wide">ÜNVANIMIZ</span></h5>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.710501394204!2d49.95276457582496!3d40.370943071447066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x403064a87834451f%3A0xf562784aea9d8b7c!2sKhudu%20Mammadov%2C%20Baku!5e0!3m2!1str!2saz!4v1770125072441!5m2!1str!2saz" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p><span class="tag">Nəzərinizə!</span> Hər növ tədbir üçün, miqyasından asılı olmayaraq, tam xidmətli keyterinq təklif edirik. Sizin ehtiyaclarınızı anlayırıq və yeməklərimizi ən mühüm meyarlara — həm gözoxşayan təqdimata, həm də mükəmməl dada sahib olacaq şəkildə hazırlayırıq.</p>
+        <p><strong>Rezervasiya</strong> üçün:</p>
+        <form action="/action_page.php" target="_blank">
+          <p><input class="input padding-16 border" type="text" placeholder="Ad" required name="Name"></p>
+          <p><input class="input padding-16 border" type="number" placeholder="Neçə nəfər olduğunuzu qeyd edin..." required
+              name="People"></p>
+          <p><input class="input padding-16 border" type="datetime-local" placeholder=" Vaxt və Tarixi qeyd edin..." required
+              name="date" value="2020-11-16T20:00"></p>
+          <p><input class="input padding-16 border" type="text" placeholder="Qeyd..."
+              required name="Message"></p>
+          <p><button class="button black" type="submit">Mesaj gonder</button></p>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="center light-grey padding-48 large">
+    <p>Powered by Gadirova Elvira</a></p>
+  </footer>
+  
+  <a href="https://wa.me/+994704303303">
+    <div class="wp"></div>
+  </a>
+
+  <script>
+    function openMenu(evt, menuName) {
+      var i, x, tablinks;
+      x = document.getElementsByClassName("menu");
+      for (i = 0; i < x.length; i++) {
+        x[i].style.display = "none";
+      }
+      tablinks = document.getElementsByClassName("tablink");
+      for (i = 0; i < x.length; i++) {
+        tablinks[i].className = tablinks[i].className.replace(" dark-grey", "");
+      }
+      document.getElementById(menuName).style.display = "block";
+      evt.currentTarget.firstElementChild.className += " dark-grey";
+    }
+    document.getElementById("myLink").click();
+  </script>
+
+</body>
+
+</html>
